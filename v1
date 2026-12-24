@@ -1078,8 +1078,8 @@ T:section("Status")
 local status = T:label("…")
 T:toggle("Stat tracker​​", "Panel", save, "Small draggable panel: score and free play hits per hour, gigs, FPS and ping.")
 T:section("About")
-T:label("Made by Mr. Sena · always free & keyless.\nFound this behind a key system? It's a stolen copy.")
-T:label("Not included: the game's \"unlock everything / set stars / admin\" remotes (ban traps) and its admin autoplay (it marks your results as auto played).")
+T:label("Made by Mr. Sena · VIP.")
+T:label("Real Skill, No Cheats: Remember, being skilled isn't about how many cheats you have, but how good you are at playing without cheating.).")
 
 T = UI.tab("Play")
 T:section("Autoplay")
@@ -1294,7 +1294,7 @@ function H.Unload()
 	if G.HRSY == H then G.HRSY = nil end
 end
 notify("Rhythm System V3", UIS.KeyboardEnabled and "Ready · RightShift menu · F6 pause" or "Ready · tap the menu button", C.clay)
-print("[Rhythm System V3] by Mr. Sena · always free & keyless · rscripts.net/@Mr. Sena | Release 24/12/2026| Author Haryasena Hendriansyah")
+print("[Rhythm System V3] by Mr. Sena · always free & keyless · github.com/69-sena | Release 24/12/2026| Author Haryasena Hendriansyah")
 
 end
 HubBody()
