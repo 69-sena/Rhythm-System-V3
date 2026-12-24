@@ -1117,7 +1117,7 @@ T:section("Places")
 T:button("Studio hub", function() local m = workspace:FindFirstChild("STUDIO HUB (PRESS E)") if m and myRoot() then LP.Character:PivotTo(m:GetPivot() * CFrame.new(0, 0, -5)) end end)
 
 T = UI.tab("Extras")
-T:section("General")
+T:section("Anti AFK Auto ")
 -- Mr. Sena auto reconnect v1
 do
 (function(ctx)
