@@ -9,7 +9,7 @@ A customizable Roblox rhythm game hub featuring a modern glassmorphism interface
 📸 Preview
 
 <p align="center">
-  <img src="images/menu.png" width="80%" alt="Main Menu">
+  <img src="assets/poto9.jpg" width="80%" alt="Main Menu">
 </p>✨ Features
 
 - Modern Glassmorphism UI
