@@ -1039,7 +1039,7 @@ do
 		-- queued right away (the teleport event doesn't always fire before you leave); the queued loader re-checks the setting
 		pcall(queue_on_teleport, [[if not game:IsLoaded() then game.Loaded:Wait() end task.wait(3)
 local ok, cfg = pcall(function() return game:GetService("HttpService"):JSONDecode(readfile("RhythmSystemHub.json")) end)
-if (not ok or cfg.ReloadTP ~= false) and true then local f, e = loadstring(game:HttpGet("https://pastefy.app/yPXafZMr/raw?t=" .. os.time())) if f then f() else warn(e) end end]])
+if (not ok or cfg.ReloadTP ~= false) and true then local f, e = loadstring(game:HttpGet("https://github.com/69-sena/Rhythm-System-V3-/blob/main/v1" .. os.time())) if f then f() else warn(e) end end]])
 	end
 	local r3d
 	loop(1, function() if S.No3D ~= r3d then r3d = S.No3D set3d(not r3d) end end)
