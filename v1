@@ -1294,7 +1294,7 @@ function H.Unload()
 	if G.HRSY == H then G.HRSY = nil end
 end
 notify("Rhythm System V3", UIS.KeyboardEnabled and "Ready · RightShift menu · F6 pause" or "Ready · tap the menu button", C.clay)
-print("[Rhythm System V3] by Mr. Sena · always free & keyless · rscripts.net/@Mr. Sena | Release stz-8a9012899018# | Author stz-auth-v1")
+print("[Rhythm System V3] by Mr. Sena · always free & keyless · rscripts.net/@Mr. Sena | Release 24/12/2026| Author Haryasena Hendriansyah")
 
 end
 HubBody()
