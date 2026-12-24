@@ -4,7 +4,7 @@ Made by Mr. Sena
 
 A customizable Roblox rhythm game hub featuring a modern glassmorphism interface.
 
-"Rhythm System Banner" (images/banner.png)
+"Rhythm System Banner"
 
 📸 Preview
 
