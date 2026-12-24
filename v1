@@ -13,13 +13,13 @@ local CHANGELOG = {
 local function set3d(on) -- 3D off: Roblox shows white behind the menu, so lay a black screen under it
 	local RunS3 = game:GetService("RunService") pcall(RunS3.Set3dRenderingEnabled, RunS3, on)
 	local G = getgenv and getgenv() or _G
-	if on then if G.Mr. SenaBlack then pcall(G.Mr. SenaBlack.Destroy, G.Mr. SenaBlack) G.Mr. SenaBlack = nil end return end
-	if G.Mr. SenaBlack and G.Mr. SenaBlack.Parent then return end
+	if on then if G.MrSenaBlack then pcall(G.MrSenaBlack.Destroy, G.MrSenaBlack) G.MrSenaBlack = nil end return end
+	if G.MrSenaBlack and G.MrSenaBlack.Parent then return end
 	pcall(function()
 		local ok, root = pcall(function() return gethui and gethui() end)
 		local sg = Instance.new("ScreenGui") sg.Name = "Mr. SenaBlack" sg.IgnoreGuiInset = true sg.ResetOnSpawn = false sg.DisplayOrder = -1
 		local f = Instance.new("Frame") f.Size = UDim2.fromScale(1, 1) f.BackgroundColor3 = Color3.new(0, 0, 0) f.BorderSizePixel = 0 f.Parent = sg
-		sg.Parent = ok and root or game:GetService("CoreGui") G.Mr. SenaBlack = sg
+		sg.Parent = ok and root or game:GetService("CoreGui") G.MrSenaBlack = sg
 	end)
 end
 local require = (function(load) -- game modules load on their own thread: a require a lighter executor refuses would take this thread's permissions with it
@@ -30,8 +30,8 @@ do
 	local done = true
 	pcall(function()
 		local G = getgenv and getgenv() or _G
-		if G.Mr. SenaPromoShown then return end
-		G.Mr. SenaPromoShown = true
+		if G.MrSenaPromoShown then return end
+		G.MrSenaPromoShown = true
 		local FILE = "Mr. SenaGithub.txt" -- asked recently? skip, so server hops and auto-reloads don't stop on it
 		local okr, last = pcall(function() return isfile(FILE) and tonumber(readfile(FILE)) end)
 		if okr and last and os.time() - last < 6 * 3600 then return end
@@ -1122,7 +1122,7 @@ T:section("General")
 do
 (function(ctx)
 	local G = getgenv and getgenv() or _G
-	if not ctx.isolated and G.Mr. SenaAutoReconnect then G.Mr. SenaAutoReconnect.stop() end
+	if not ctx.isolated and G.MrSenaAutoReconnect then G.MrSenaAutoReconnect.stop() end
 	local GS = game:GetService("GuiService")
 	local TP = game:GetService("TeleportService")
 	local HS = game:GetService("HttpService")
@@ -1149,9 +1149,9 @@ do
 	function R.stop()
 		R.alive=false R.pending=false
 		for _,c in ipairs(R.links) do c:Disconnect() end table.clear(R.links)
-		if not ctx.isolated and G.Mr. SenaAutoReconnect==R then G.Mr. SenaAutoReconnect=nil end
+		if not ctx.isolated and G.MrSenaAutoReconnect==R then G.MrSenaAutoReconnect=nil end
 	end
-	if not ctx.isolated then G.Mr. SenaAutoReconnect=R end
+	if not ctx.isolated then G.MrSenaAutoReconnect=R end
 	pcall(function() local t=HS:JSONDecode(readfile(cfg)) if type(t.enabled)=="boolean" then R.enabled=t.enabled end end)
 	function R.setEnabled(v)
 		R.enabled=v==true R.pending=false R.attempts=0 R.exhausted=false
